@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#menu{
+    background-color:#512303;
+    padding: 7px;
+    box-shadow: 5px 5px 10px #000000;
+    
+}
+#menu li{
+    display: inline-block;
+    list-style: none;
+    padding: 3px;
+    padding-left: 35px;
+    
+}
+#menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.eagle-lake-regular {
+  font-family: "Eagle Lake", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.foto{
+    width: 300px;
+    height: 300px;
+    padding: 15px;
+}
+#fuente-externa{
+    font-size: 24px;
+    color: #512303;
+    text-shadow: 2px 2px 4px #000000;
+    padding: 5px;
+}
+#cajalogo{
+    background-color: #e96f17;
+}
+#textosinformativos{
+    background-color: #6c4d36;
+    padding: 100px;
+}
+.titulopie{
+    font-size: 27px;
+}
