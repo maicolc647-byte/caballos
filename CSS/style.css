@@ -48,3 +48,71 @@
 .titulopie{
     font-size: 27px;
 }
+.bton-redes{
+    width: 50px;
+    height: 50px;
+    background-color: chartreuse;
+    transition: 0.3s;
+}
+.bton-redes:hover{
+    background-color: #512303;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.bton-redes:active{
+    background-color: #e96f17;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+p:nth-child(even){
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+}
+.conact{
+    width: 200px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(225, 127, 70);
+}
+.conact:focus{
+    background-color: #512303;
+    color: white;
+    transition: 0.3s;
+}
+.servicioppal{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 0px;
+    padding: 50px;
+}
+.cajaserv{
+    width: 300px;
+    height: 300px;
+    background-color: #cabaae;
+    animation: cambiocolores 2s infinite alternate;
+   box-shadow: 5px 5px 10px #000000;
+}
+.cajaserv:hover{
+    animation: rebote 0.5s infinite alternate;
+}
+@keyframes cambiocolores{
+    from{ background-color: #512303;}
+
+    to{ background-color: #e96f17;}
+}
+@keyframes cambiocolores2{
+    from{ background-color: #6b5e54;}
+
+    to{ background-color: #22aaa6;}
+    
+}
+@keyframes rebote{
+    from{ transform: translateY(0);}
+
+    to{ transform: translateY(-20px);}
+}
